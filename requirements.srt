@@ -1,0 +1,10 @@
+whisper
+torch
+torchaudio
+soundfile
+ffmpeg-python
+numpy
+pydub
+piper-tts
+srt
+groq
